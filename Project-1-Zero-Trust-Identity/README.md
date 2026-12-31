@@ -387,3 +387,74 @@ This project is conducted in a personal Microsoft Entra ID Free learning tenant.
 Implemented controls, observed configurations, proposed enterprise architecture, licensing limitations and outstanding validation tests are documented separately to maintain technical accuracy.
 
 Group-based application assignment, Conditional Access enforcement and successful FIDO2 sign-in remain subject to licensing or further validation.
+
+---
+
+## Phase 5 - Conditional Access Security Architecture
+
+**Status:** Completed - Assessment and Architecture Design
+
+### Objectives
+
+- Assess existing Conditional Access capabilities.
+- Investigate authentication and policy enforcement.
+- Design enterprise Zero Trust access policies.
+- Identify licensing and implementation gaps.
+- Develop deployment, validation and rollback strategies.
+
+### Practical Activities Completed
+
+- Conditional Access capability assessment.
+- Named location configuration assessment.
+- Authentication context assessment.
+- Built-in authentication strength analysis.
+- Interactive sign-in log investigation.
+- Security Defaults enforcement verification.
+- Successful synced passkey authentication-step verification.
+- MFA policy evaluation analysis.
+- Authentication interruption troubleshooting.
+
+### Enterprise Conditional Access Policy Catalogue
+
+| Policy ID | Policy Description | Status |
+|---|---|---|
+| CA-001 | Require MFA for all users | Designed |
+| CA-002 | Require phishing-resistant MFA for administrators | Designed |
+| CA-003 | Block legacy authentication | Designed |
+| CA-004 | Require compliant Finance devices | Designed |
+| CA-005 | Block unapproved locations | Designed |
+| CA-006 | Block high-risk sign-ins | Designed |
+| CA-007 | Remediate high-risk users | Designed |
+
+### Key Security Findings
+
+- Security Defaults successfully satisfied the observed MFA policy requirement.
+- Synced passkey authentication was verified through authentication logs.
+- Sign-in interruption code 50140 was investigated and identified as an expected keep-me-signed-in prompt.
+- No named locations or authentication contexts were configured.
+- Custom Conditional Access deployment remains restricted by current licensing.
+
+### Enterprise Deliverables
+
+- Seven Conditional Access policy designs.
+- Zero Trust access decision architecture.
+- Security risk and remediation register.
+- Policy interaction and conflict analysis.
+- Enterprise deployment roadmap.
+- Validation scenarios.
+- Rollback and business continuity strategy.
+- Security monitoring framework.
+
+### Technical Documentation
+
+[View the complete Conditional Access Security Architecture](./Conditional-Access-Security-Architecture.md)
+
+### Implementation Limitations
+
+This phase was conducted in a personal Microsoft Entra ID Free learning tenant.
+
+Existing Security Defaults enforcement and authentication evidence were practically investigated.
+
+The seven custom Conditional Access policies represent proposed enterprise architecture. Deployment and functional validation require appropriate Microsoft Entra ID P1/P2 licensing, device management capabilities and application readiness.
+
+No custom Conditional Access policy deployment is claimed.
